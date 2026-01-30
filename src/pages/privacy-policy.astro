@@ -1,0 +1,14 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const title = "Privacy Policy | CIDR.xyz";
+const description = "Privacy policy for CIDR.xyz";
+
+import { Content as PrivacyPolicyContent } from "../content/privacy-policy.md";
+---
+
+<Layout title={title} description={description}>
+	<article class="prose prose-lg mx-auto">
+		<PrivacyPolicyContent />
+	</article>
+</Layout>
